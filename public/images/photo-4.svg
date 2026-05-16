@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d2a55"/>
+      <stop offset="40%" stop-color="#c0517a"/>
+      <stop offset="75%" stop-color="#f4a361"/>
+      <stop offset="100%" stop-color="#fcd9a4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sunset)"/>
+  <circle cx="600" cy="540" r="70" fill="#ffe7b5" opacity="0.95"/>
+  <rect y="600" width="1200" height="200" fill="#3a2f29"/>
+  <g fill="#1f1814">
+    <rect x="0" y="560" width="1200" height="20"/>
+    <rect x="80" y="500" width="20" height="80"/>
+    <rect x="280" y="500" width="20" height="80"/>
+    <rect x="900" y="500" width="20" height="80"/>
+    <rect x="1100" y="500" width="20" height="80"/>
+  </g>
+  <g fill="#2a221d">
+    <rect x="400" y="640" width="400" height="120" rx="10"/>
+    <rect x="430" y="610" width="80" height="40"/>
+    <rect x="690" y="610" width="80" height="40"/>
+  </g>
+  <text x="600" y="780" font-family="Helvetica, Arial" font-size="20" fill="#fff" text-anchor="middle" opacity="0.6">Deck at sunset</text>
+</svg>

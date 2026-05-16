@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <rect width="1200" height="800" fill="#eef2f1"/>
+  <g fill="#d8dedd">
+    <rect x="0" y="0" width="600" height="800"/>
+  </g>
+  <rect x="120" y="220" width="380" height="240" rx="20" fill="#fff" stroke="#bcc4c1" stroke-width="4"/>
+  <rect x="220" y="180" width="180" height="60" rx="8" fill="#cfd6d3"/>
+  <rect x="700" y="120" width="340" height="500" rx="14" fill="#fff" stroke="#bcc4c1" stroke-width="4"/>
+  <circle cx="870" cy="240" r="40" fill="#cfd6d3"/>
+  <rect x="760" y="320" width="220" height="20" rx="6" fill="#cfd6d3"/>
+  <rect x="760" y="360" width="220" height="20" rx="6" fill="#cfd6d3"/>
+  <rect x="760" y="400" width="160" height="20" rx="6" fill="#cfd6d3"/>
+  <rect x="0" y="650" width="1200" height="150" fill="#c8d0cd"/>
+  <text x="600" y="770" font-family="Helvetica, Arial" font-size="20" fill="#5a6663" text-anchor="middle" opacity="0.7">Bathroom</text>
+</svg>

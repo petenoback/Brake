@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <rect width="1200" height="800" fill="#f3efe7"/>
+  <rect y="0" width="1200" height="380" fill="#dad3c4"/>
+  <g fill="#7a6b54">
+    <rect x="80" y="100" width="260" height="180" rx="10"/>
+    <rect x="380" y="100" width="260" height="180" rx="10"/>
+    <rect x="680" y="100" width="260" height="180" rx="10"/>
+    <rect x="980" y="100" width="160" height="180" rx="10"/>
+  </g>
+  <rect x="60" y="380" width="1080" height="40" fill="#3a3a3a"/>
+  <rect x="60" y="420" width="1080" height="240" fill="#5a4d3a"/>
+  <g fill="#3a3a3a">
+    <rect x="120" y="460" width="200" height="180" rx="6"/>
+    <rect x="360" y="460" width="280" height="180" rx="6"/>
+    <rect x="680" y="460" width="200" height="180" rx="6"/>
+    <rect x="920" y="460" width="180" height="180" rx="6"/>
+  </g>
+  <rect x="380" y="420" width="220" height="30" fill="#222"/>
+  <circle cx="470" cy="370" r="14" fill="#c8a96a"/>
+  <circle cx="510" cy="370" r="14" fill="#c8a96a"/>
+  <text x="600" y="770" font-family="Helvetica, Arial" font-size="20" fill="#7a6b4e" text-anchor="middle" opacity="0.6">Kitchen</text>
+</svg>

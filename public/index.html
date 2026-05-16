@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Brake House — Short-Term Rental</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark">◆</span>
+          <span class="brand-name" id="brandName">The Brake House</span>
+        </a>
+        <nav class="nav">
+          <a href="#gallery">Gallery</a>
+          <a href="#details">Details</a>
+          <a href="#book">Book</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 id="heroTitle">The Brake House</h1>
+        <p id="heroTagline" class="hero-tagline"></p>
+        <div class="hero-meta">
+          <span id="heroLocation"></span>
+          <span class="dot">·</span>
+          <span id="heroSleeps"></span>
+          <span class="dot">·</span>
+          <span id="heroBeds"></span>
+        </div>
+        <a href="#book" class="btn btn-primary">Check availability</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section id="details" class="section section-alt">
+      <div class="container details-grid">
+        <div>
+          <h2>About this place</h2>
+          <p id="description"></p>
+          <div class="info-row">
+            <div><strong id="infoSleeps"></strong><span>guests</span></div>
+            <div><strong id="infoBeds"></strong><span>bedrooms</span></div>
+            <div><strong id="infoBaths"></strong><span>baths</span></div>
+            <div><strong id="infoMin"></strong><span>min nights</span></div>
+          </div>
+          <h3>Amenities</h3>
+          <ul id="amenities" class="amenities"></ul>
+          <h3>House rules</h3>
+          <ul class="amenities">
+            <li>Check-in: <span id="checkInTime"></span></li>
+            <li>Check-out: <span id="checkOutTime"></span></li>
+            <li>No smoking</li>
+            <li>No parties or events</li>
+          </ul>
+        </div>
+        <aside class="price-card">
+          <div class="price-row">
+            <span class="price"><span id="priceNight"></span></span>
+            <span class="price-suffix">/ night</span>
+          </div>
+          <div class="price-row muted">
+            <span>Cleaning fee</span>
+            <span id="priceCleaning"></span>
+          </div>
+          <a href="#book" class="btn btn-primary btn-block">Book now</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="book" class="section">
+      <div class="container booking-grid">
+        <div>
+          <h2>Pick your dates</h2>
+          <p class="muted">
+            Click a check-in date, then a check-out date. Blocked nights are unavailable.
+          </p>
+          <div id="calendar" class="calendar"></div>
+          <div class="legend">
+            <span><span class="swatch available"></span> Available</span>
+            <span><span class="swatch selected"></span> Selected</span>
+            <span><span class="swatch blocked"></span> Booked</span>
+            <span><span class="swatch past"></span> Past</span>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form" novalidate>
+          <h2>Request booking</h2>
+          <div class="summary" id="summary">
+            <p class="muted">Select your check-in and check-out dates to see the total.</p>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Check-in</span>
+              <input type="date" name="checkIn" id="checkIn" readonly required />
+            </label>
+            <label class="field">
+              <span>Check-out</span>
+              <input type="date" name="checkOut" id="checkOut" readonly required />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Guests</span>
+            <input type="number" name="guests" id="guests" min="1" value="2" required />
+          </label>
+
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label class="field">
+              <span>Phone (optional)</span>
+              <input type="tel" name="phone" autocomplete="tel" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Message (optional)</span>
+            <textarea name="message" rows="3" maxlength="1000" placeholder="Tell the host about your trip..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+            Request to book
+          </button>
+          <p id="formMessage" class="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> <span class="footer-name">The Brake House</span>. Questions? <a id="contactLink" href="#">Contact host</a>.</p>
+      </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" hidden>
+      <button class="lightbox-close" aria-label="Close">×</button>
+      <button class="lightbox-prev" aria-label="Previous">‹</button>
+      <img id="lightboxImg" alt="" />
+      <button class="lightbox-next" aria-label="Next">›</button>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

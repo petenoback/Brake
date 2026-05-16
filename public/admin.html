@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin — Bookings</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/"><span class="brand-mark">◆</span><span>Admin</span></a>
+        <nav class="nav"><a href="/">View site</a></nav>
+      </div>
+    </header>
+    <section class="section">
+      <div class="container">
+        <h2>Booking requests</h2>
+        <div id="authBox" class="booking-form" style="max-width: 420px; position: static;">
+          <label class="field">
+            <span>Admin token</span>
+            <input type="password" id="token" placeholder="Enter admin token" />
+          </label>
+          <button class="btn btn-primary btn-block" id="loginBtn">Load bookings</button>
+          <p id="authMsg" class="form-message"></p>
+        </div>
+        <div id="bookingsWrap" hidden>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Created</th>
+                <th>Guest</th>
+                <th>Dates</th>
+                <th>Guests</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <script src="/admin.js"></script>
+  </body>
+</html>

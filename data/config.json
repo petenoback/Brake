@@ -1,0 +1,53 @@
+{
+  "listingName": "The Brake House",
+  "tagline": "A modern coastal retreat — your home away from home.",
+  "description": "Wake up to ocean views, cook in a chef-grade kitchen, and unwind on the private deck. Sleeps 6, two bathrooms, fast Wi-Fi, and a dedicated workspace.",
+  "location": "Pacific Coast, CA",
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sleeps": 6,
+  "nightlyRate": 285,
+  "cleaningFee": 95,
+  "currency": "USD",
+  "minNights": 2,
+  "maxNights": 30,
+  "checkInTime": "4:00 PM",
+  "checkOutTime": "10:00 AM",
+  "amenities": [
+    "Ocean view",
+    "Fast Wi-Fi",
+    "Full kitchen",
+    "Workspace",
+    "Free parking",
+    "Washer & dryer",
+    "Heating & A/C",
+    "Outdoor deck"
+  ],
+  "photos": [
+    {
+      "src": "/images/photo-1.svg",
+      "alt": "Living room with ocean view"
+    },
+    {
+      "src": "/images/photo-2.svg",
+      "alt": "Master bedroom"
+    },
+    {
+      "src": "/images/photo-3.svg",
+      "alt": "Kitchen"
+    },
+    {
+      "src": "/images/photo-4.svg",
+      "alt": "Deck at sunset"
+    },
+    {
+      "src": "/images/photo-5.svg",
+      "alt": "Bathroom"
+    },
+    {
+      "src": "/images/photo-6.svg",
+      "alt": "Exterior"
+    }
+  ],
+  "contactEmail": "host@example.com"
+}

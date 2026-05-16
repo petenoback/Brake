@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <rect width="1200" height="800" fill="#e8dcc6"/>
+  <rect width="1200" height="200" fill="#d6c7ab"/>
+  <rect x="0" y="200" width="1200" height="600" fill="#efe5d3"/>
+  <g>
+    <rect x="200" y="380" width="800" height="280" rx="18" fill="#fff"/>
+    <rect x="200" y="340" width="800" height="60" fill="#b9a07e"/>
+    <rect x="240" y="430" width="340" height="180" fill="#d6cdb8" rx="10"/>
+    <rect x="620" y="430" width="340" height="180" fill="#d6cdb8" rx="10"/>
+    <rect x="200" y="640" width="800" height="40" fill="#a3886a"/>
+  </g>
+  <rect x="120" y="500" width="60" height="160" fill="#8d7456"/>
+  <rect x="1020" y="500" width="60" height="160" fill="#8d7456"/>
+  <circle cx="150" cy="500" r="40" fill="#fdf6e3"/>
+  <circle cx="1050" cy="500" r="40" fill="#fdf6e3"/>
+  <rect x="500" y="80" width="200" height="160" fill="#fff" stroke="#b9a07e" stroke-width="6"/>
+  <text x="600" y="770" font-family="Helvetica, Arial" font-size="20" fill="#7a6b4e" text-anchor="middle" opacity="0.6">Master bedroom</text>
+</svg>
